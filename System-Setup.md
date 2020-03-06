@@ -19,3 +19,16 @@ Text2ALM requires two additional systems to be downloaded and set up prior to us
 1) Download Stanford CoreNLP version 3.9.2 from the Stanford CoreNLP's site.  [Found Here](https://stanfordnlp.github.io/CoreNLP/history.html)
 
 2) Unzip the .zip file into the 'Resources' folder.
+
+## Final Package Structure:
+After all these steps, you should have the following package structure:
+- Resources
+    - srl-*
+    - models
+        - eng
+            - CoNLL2009-ST-English-ALL.anna-3.3.srl-4.1.srl.model
+            - CoNLL2009-ST-English-ALL.anna-3.3.parser.model
+            - CoNLL2009-ST-English-ALL.anna-3.3.postagger.model
+            - CoNLL2009-ST-English-ALL.anna-3.3.lemmatizer.model
+    - stanford-corenlp-*
+    
