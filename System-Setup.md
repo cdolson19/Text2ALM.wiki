@@ -20,7 +20,7 @@ Text2ALM requires two additional systems to be downloaded and set up prior to us
 
 2) Unzip the .zip file into the 'Resources' folder.
 
-## Final Package Structure:
+## Final Package Structure
 After all these steps, you should have the following package structure:
 - Resources
     - srl-*
@@ -31,4 +31,6 @@ After all these steps, you should have the following package structure:
             - CoNLL2009-ST-English-ALL.anna-3.3.postagger.model
             - CoNLL2009-ST-English-ALL.anna-3.3.lemmatizer.model
     - stanford-corenlp-*
-    
+
+## Update LTH Script
+To help make the system easier to run, overwrite the contents of `srl-*/scripts/run_http_server.sh` with the contents in `Text2ALM/run_http_server.sh`
