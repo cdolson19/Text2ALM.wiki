@@ -1,6 +1,6 @@
 Text2ALM requires two additional systems to be downloaded and set up prior to use: **LTH** and **StanfordCoreNLP**.
 
-# Downloading LTH
+## Downloading LTH
 1) Download "srl-4.31.tgz" from the mate-tools Google Code repository.  [Found Here](https://code.google.com/archive/p/mate-tools/downloads?page=1)
 
 2) Unzip the .tgz file into a 'Resources' folder.
@@ -14,7 +14,7 @@ Text2ALM requires two additional systems to be downloaded and set up prior to us
 4)  Add these to the 'Resources' folder under the following package structure:
     `Resources/models/eng/*.model`
 
-# Downloading StanfordCoreNLP
+## Downloading StanfordCoreNLP
 1) Download Stanford CoreNLP version 3.9.2 from the Stanford CoreNLP's site.  [Found Here](https://stanfordnlp.github.io/CoreNLP/history.html)
 
 2) Unzip the .zip file into the 'Resources' folder.
