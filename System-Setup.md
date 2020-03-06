@@ -1,3 +1,4 @@
+# External Resources To Download
 Text2ALM requires two additional systems to be downloaded and set up prior to use: **LTH** and **StanfordCoreNLP**.
 
 ## Downloading LTH
