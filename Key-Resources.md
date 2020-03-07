@@ -1,4 +1,3 @@
-# Key Components
 ## Text2DRS
 The Text2DRS subsystem converts a given narrative text file to a discourse representation structure (DRS). 
 This system identifies events in the narrative and represents the roles of the narrative's entities in the events. It does this by mapping events to their corresponding VerbNet classes and entities participating in the event to their corresponding VerbNet thematic roles. This system relies on Stanford CoreNLP, LTH, Semlink, and VerbNet.
