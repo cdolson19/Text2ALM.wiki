@@ -1,5 +1,3 @@
-# Additional Tools
-
 ## Additional Subsystems in Text2ALM
 
 ### BABI Parser
