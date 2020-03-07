@@ -39,3 +39,7 @@ Text2ALM's config file needs to be updated to point to the instances of `Stanfor
 4) The `LTH_PORT` value must match the port used for 'LTH'.
 
 5) The 'LTH_HOST' address must match the address hosting 'LTH'. For example, this can be your IP address, such as `http://<IP_Address>:{LTH_PORT}/parse`.
+
+***
+
+Once this preliminary work is complete, Text2ALM can execute the commands provided in []().
