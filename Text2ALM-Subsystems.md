@@ -1,4 +1,4 @@
-## Additional Subsystems in Text2ALM
+## Subsystems in Text2ALM
 
 ### BABI Parser
 The Facebook bAbI project contains a set of 20 tasks for testing text understanding and reasoning [https://research.fb.com/downloads/babi/]. The 20 QA bAbI tasks are used to train, test, and evaluate this system.
