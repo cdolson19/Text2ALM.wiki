@@ -42,4 +42,4 @@ Text2ALM's config file needs to be updated to point to the instances of `Stanfor
 
 ***
 
-Once this preliminary work is complete, Text2ALM can execute the commands provided in []().
+Once this preliminary work is complete, Text2ALM can execute the commands provided in [Text2ALM Commands](https://github.com/cdolson19/Text2ALM/wiki/Text2ALM-Commands).
