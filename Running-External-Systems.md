@@ -22,4 +22,4 @@ sh run_http_server.sh 8071 '/home/resources/models/eng/'
 
 Assuming the package structures are set up correctly and the port numbers are available, `Stanford CoreNLP` and `LTH` should both be running now and available for `Text2ALM` to use.
 
-Instances of `Stanford CoreNLP` and `LTH` need to be running anytime `Text2ALM` is used.
+**Instances of `Stanford CoreNLP` and `LTH` need to be running anytime `Text2ALM` is used.**
