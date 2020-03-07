@@ -1,6 +1,6 @@
 [Home](https://github.com/cdolson19/Text2ALM/wiki)
 
-[System Setup](https://github.com/cdolson19/Text2ALM/wiki/Initial-System-Setup)
+[System Setup](https://github.com/cdolson19/Text2ALM/wiki/System-Setup)
 
 [Running Text2ALM](https://github.com/cdolson19/Text2ALM/wiki/Running-Text2ALM)
 
