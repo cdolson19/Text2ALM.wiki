@@ -7,3 +7,5 @@
 [Text2ALM Commands](https://github.com/cdolson19/Text2ALM/wiki/Text2ALM-Commands)
 
 [Text2ALM Subsystems](https://github.com/cdolson19/Text2ALM/wiki/Text2ALM-Subsystems)
+
+[Key Resources](https://github.com/cdolson19/Text2ALM/wiki/Key-Resources)
