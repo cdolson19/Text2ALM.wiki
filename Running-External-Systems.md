@@ -16,8 +16,7 @@ java -mx4g -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer -port 9001 -t
 ```
 sh run_http_server.sh 8071 '/home/resources/models/eng/'
 ```
-**NOTICE:** The port number (8071 in this instance) can change, but must match the same value as the `LTH_PORT` listed in Text2ALM's `config.py` file. Also, the file path ('/home/resources/models/eng/') must be the path to the CoNLL2009 models.
-
+**NOTICE:** The port number (8071 in this instance) can change, but must match the same value as the `LTH_PORT` listed in Text2ALM's `config.py` file. Also, the file path ('/home/resources/models/eng/') must be the path to the CoNLL2009 models. This command also assumes that you have replaced the `run_http_server.sh` script as outlined in [System Setup](https://github.com/cdolson19/Text2ALM/wiki/Initial-System-Setup).
 
 ***
 
