@@ -37,6 +37,8 @@ Text2ALM requires two additional systems to be downloaded and set up prior to us
 4)  Add these to the 'resources' folder under the following package structure:
     `Resources/models/eng/*.model`
 
+5)  Rename `CoNLL2009-ST-English-ALL.anna-3.3.srl-4.1.srl.model` to `CoNLL2009-ST-English-ALL.anna-3.3.srl.model`
+
 ### Downloading StanfordCoreNLP
 
 1) Download Stanford CoreNLP version 3.9.2 from the Stanford CoreNLP's site.  [Found Here](https://stanfordnlp.github.io/CoreNLP/history.html)
@@ -49,7 +51,7 @@ After all these steps, you should have the following package structure:
     - srl-*
     - models
         - eng
-            - CoNLL2009-ST-English-ALL.anna-3.3.srl-4.1.srl.model
+            - CoNLL2009-ST-English-ALL.anna-3.3.srl.model
             - CoNLL2009-ST-English-ALL.anna-3.3.parser.model
             - CoNLL2009-ST-English-ALL.anna-3.3.postagger.model
             - CoNLL2009-ST-English-ALL.anna-3.3.lemmatizer.model
